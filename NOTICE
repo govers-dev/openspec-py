@@ -4,7 +4,7 @@ OpenSpec Python CLI
 This package is an independent, lean Python implementation of the OpenSpec
 command-line interface. It is not the official TypeScript distribution.
 
-Copyright (c) 2026 goverswim
+Copyright (c) 2026 govers-dev
 Licensed under the MIT License. See LICENSE.
 
 Bundled static assets
