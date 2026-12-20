@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openspec"
+version = "2.4.1"
+description = "Lean Python implementation of the OpenSpec CLI for spec-driven development"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "goverswim" }]
+keywords = ["openspec", "specs", "cli", "spec-driven"]
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+openspec = "openspec.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/goverswim/openspec-py"
+Upstream = "https://github.com/Fission-AI/OpenSpec"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+openspec = [
+  "data/LICENSE.openspec",
+  "data/skills/**/*",
+  "data/schemas/**/*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
