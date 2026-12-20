@@ -22,7 +22,7 @@ def run_cli(*args: str, cwd: Path, check: bool = False) -> subprocess.CompletedP
     env = os.environ.copy()
     env["PYTHONPATH"] = str(SRC) + os.pathsep + env.get("PYTHONPATH", "")
     result = subprocess.run(
-        [sys.executable, "-m", "openspec", *args],
+        [sys.executable, "-m", "_openspec", *args],
         cwd=cwd,
         text=True,
         capture_output=True,

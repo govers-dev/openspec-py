@@ -10,18 +10,18 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from openspec.archive_cmd import ArchiveBlocked, archive_change
-from openspec.discovery import (
+from _openspec.archive_cmd import ArchiveBlocked, archive_change
+from _openspec.discovery import (
     describe_nested_change,
     discover_spec_files,
     find_nested_changes,
     find_nested_changes_in,
     list_active_changes,
 )
-from openspec.errors import OpenSpecError, diagnostic_from_error
-from openspec.graph import list_schemas_with_info, load_schema_from_dir, resolve_schema_dir, schema_source
-from openspec.init_cmd import init_project
-from openspec.lifecycle import (
+from _openspec.errors import OpenSpecError, diagnostic_from_error
+from _openspec.graph import list_schemas_with_info, load_schema_from_dir, resolve_schema_dir, schema_source
+from _openspec.init_cmd import init_project
+from _openspec.lifecycle import (
     lifecycle_hook_problem,
     list_hooks,
     load_operation_lifecycle,
@@ -29,17 +29,17 @@ from openspec.lifecycle import (
     resolve_lifecycle_actions,
     to_lifecycle_error,
 )
-from openspec.metadata import folder_style_name_problem
-from openspec.parsers import MarkdownParser, parse_change_with_deltas, requirement_to_json
-from openspec.root import (
+from _openspec.metadata import folder_style_name_problem
+from _openspec.parsers import MarkdownParser, parse_change_with_deltas, requirement_to_json
+from _openspec.root import (
     inspect_openspec_root,
     read_config_parse_error,
     resolve_root,
     to_root_output,
 )
-from openspec.tasks import format_task_status, get_task_progress_for_change
-from openspec.validation import validate_change_delta_specs, validate_spec
-from openspec.workflow import (
+from _openspec.tasks import format_task_status, get_task_progress_for_change
+from _openspec.validation import validate_change_delta_specs, validate_spec
+from _openspec.workflow import (
     create_change,
     format_change_status,
     generate_apply_instructions,
@@ -49,7 +49,7 @@ from openspec.workflow import (
     load_change_context,
     validate_change_exists,
 )
-from openspec import __version__
+from _openspec import __version__
 
 
 def emit_json(payload: Any) -> None:

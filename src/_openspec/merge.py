@@ -6,8 +6,8 @@ import re
 from pathlib import Path
 from typing import Any
 
-from openspec.discovery import discover_spec_files
-from openspec.parsers import (
+from _openspec.discovery import discover_spec_files
+from _openspec.parsers import (
     MarkdownParser,
     build_code_fence_mask,
     describe_scenario_balance,
@@ -23,7 +23,7 @@ from openspec.parsers import (
     normalize_requirement_name,
     parse_delta_spec,
 )
-from openspec.validation import (
+from _openspec.validation import (
     MIN_PURPOSE_LENGTH,
     PURPOSE_PLACEHOLDER_PREFIX,
     PURPOSE_PLACEHOLDER_SUFFIX,
@@ -290,7 +290,7 @@ def build_updated_spec(update: dict[str, Any], change_name: str, silent: bool = 
         new_header = f"### Requirement: {dest}"
         raw_lines = block.raw.split("\n")
         raw_lines[0] = new_header
-        from openspec.parsers import RequirementBlock
+        from _openspec.parsers import RequirementBlock
 
         name_to_block[dest] = RequirementBlock(header_line=new_header, name=dest, raw="\n".join(raw_lines))
         if source in ordered_keys:

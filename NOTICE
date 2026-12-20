@@ -10,8 +10,8 @@ Licensed under the MIT License. See LICENSE.
 Bundled static assets
 ---------------------
 
-The files under `src/openspec/data/skills/` and
-`src/openspec/data/schemas/spec-driven/` are copied from the upstream
+The files under `src/_openspec/data/skills/` and
+`src/_openspec/data/schemas/spec-driven/` are copied from the upstream
 OpenSpec project:
 
   OpenSpec v2.4.1
@@ -20,6 +20,6 @@ OpenSpec project:
   Licensed under the MIT License
 
 The upstream MIT license text is included at
-`src/openspec/data/LICENSE.openspec`. Those bundled files remain under
+`src/_openspec/data/LICENSE.openspec`. Those bundled files remain under
 that license. The combined work in this repository is released under the
 MIT License in LICENSE, which retains both copyright notices.

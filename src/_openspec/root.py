@@ -7,7 +7,7 @@ from typing import Any
 
 import yaml
 
-from openspec.errors import OpenSpecError
+from _openspec.errors import OpenSpecError
 
 DEFAULT_SCHEMA = "spec-driven"
 

@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from openspec.merge import build_updated_spec, find_spec_updates
+from _openspec.merge import build_updated_spec, find_spec_updates
 
 
 MAIN = """# Auth Specification

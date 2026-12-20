@@ -7,8 +7,8 @@ from typing import Any
 
 import yaml
 
-from openspec.errors import OpenSpecError
-from openspec.root import DEFAULT_SCHEMA
+from _openspec.errors import OpenSpecError
+from _openspec.root import DEFAULT_SCHEMA
 
 PACKAGE_DATA = Path(__file__).resolve().parent / "data"
 
@@ -260,8 +260,8 @@ def list_schemas_with_info(project_root: Path | str | None = None) -> list[dict[
 
 
 def resolve_change_schema(change_dir: Path, override: str | None, project_root: Path | str) -> tuple[str, Path]:
-    from openspec.metadata import read_change_metadata
-    from openspec.root import read_project_config
+    from _openspec.metadata import read_change_metadata
+    from _openspec.root import read_project_config
 
     if override:
         return override, resolve_schema_dir(override, project_root)

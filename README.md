@@ -2,14 +2,24 @@
 
 Lean, drop-in Python implementation of the [OpenSpec](https://github.com/Fission-AI/OpenSpec) command-line interface (upstream v2.4.1). Use this when a project can run Python 3.10+ and cannot use Node.js, TypeScript, or the official prebuilt binaries.
 
-This package is an independent implementation, copyright (c) 2026 govers-dev and released under the MIT License. Bundled `skills/` and `schemas/spec-driven/` files are copied from upstream OpenSpec (copyright (c) 2025 FISSION AI INC) and remain under the MIT license. See [NOTICE](NOTICE), [LICENSE](LICENSE), and [src/openspec/data/LICENSE.openspec](src/openspec/data/LICENSE.openspec).
+This package is an independent implementation, copyright (c) 2026 govers-dev and released under the MIT License. Bundled `skills/` and `schemas/spec-driven/` files are copied from upstream OpenSpec (copyright (c) 2025 FISSION AI INC) and remain under the MIT license. See [NOTICE](NOTICE), [LICENSE](LICENSE), and [src/_openspec/data/LICENSE.openspec](src/_openspec/data/LICENSE.openspec).
+
+`openspec-py` is CLI-only. It has no public Python API. Install it as a command-line tool and run `openspec`; do not import it as a library dependency.
 
 ## Install
 
+Recommended CLI-tool installs:
+
+```bash
+uv tool install openspec-py
+# or
+pipx install openspec-py
+```
+
+You can also install it with pip:
+
 ```bash
 pip install openspec-py
-# or
-uv tool install openspec-py
 ```
 
 From a local checkout:

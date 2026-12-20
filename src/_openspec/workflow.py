@@ -5,8 +5,8 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from openspec.errors import OpenSpecError
-from openspec.graph import (
+from _openspec.errors import OpenSpecError
+from _openspec.graph import (
     ArtifactGraph,
     is_specs_artifact_path,
     load_schema_from_dir,
@@ -15,7 +15,7 @@ from openspec.graph import (
     resolve_change_schema,
     resolve_schema_dir,
 )
-from openspec.metadata import (
+from _openspec.metadata import (
     read_change_metadata,
     read_skip_specs_marker,
     read_unknown_change_metadata_keys,
@@ -24,8 +24,8 @@ from openspec.metadata import (
     validate_change_name,
     write_change_metadata,
 )
-from openspec.root import DEFAULT_SCHEMA, planning_home, read_project_config
-from openspec.tasks import parse_located_task_lines
+from _openspec.root import DEFAULT_SCHEMA, planning_home, read_project_config
+from _openspec.tasks import parse_located_task_lines
 
 SKIP_SPECS_INSTRUCTIONS_WARNING = (
     "This change declares skip_specs: true in .openspec.yaml (no spec-level behavior changes), so this artifact is skipped.\n"

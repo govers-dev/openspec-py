@@ -9,7 +9,7 @@ from typing import Any
 
 import yaml
 
-from openspec.errors import OpenSpecError
+from _openspec.errors import OpenSpecError
 
 METADATA_FILENAME = ".openspec.yaml"
 CHANGE_METADATA_KNOWN_KEYS = (

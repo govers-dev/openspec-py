@@ -1,4 +1,4 @@
-from openspec.parsers import MarkdownParser, extract_requirements_section, parse_delta_spec
+from _openspec.parsers import MarkdownParser, extract_requirements_section, parse_delta_spec
 
 
 SPEC = """# Auth Specification

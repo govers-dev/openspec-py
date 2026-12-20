@@ -5,9 +5,9 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
-from openspec.errors import OpenSpecError
-from openspec.graph import package_skills_dir
-from openspec.root import DEFAULT_SCHEMA, serialize_config
+from _openspec.errors import OpenSpecError
+from _openspec.graph import package_skills_dir
+from _openspec.root import DEFAULT_SCHEMA, serialize_config
 
 TOOL_SKILL_DIRS = {
     "cursor": ".cursor/skills",

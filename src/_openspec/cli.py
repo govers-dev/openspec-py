@@ -6,8 +6,8 @@ import argparse
 import sys
 from typing import Sequence
 
-from openspec import __version__
-from openspec.commands import (
+from _openspec import __version__
+from _openspec.commands import (
     cmd_archive,
     cmd_context,
     cmd_doctor,

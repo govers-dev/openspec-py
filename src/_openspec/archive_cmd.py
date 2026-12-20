@@ -9,18 +9,18 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
-from openspec.discovery import discover_spec_files, find_nested_changes_in, find_unread_delta_files, has_any_file_under, describe_nested_change
-from openspec.errors import OpenSpecError
-from openspec.merge import build_updated_spec, find_spec_updates, is_retirable_spec
-from openspec.metadata import (
+from _openspec.discovery import discover_spec_files, find_nested_changes_in, find_unread_delta_files, has_any_file_under, describe_nested_change
+from _openspec.errors import OpenSpecError
+from _openspec.merge import build_updated_spec, find_spec_updates, is_retirable_spec
+from _openspec.metadata import (
     folder_style_name_problem,
     format_unknown_change_metadata_keys_message,
     read_retire_capabilities_marker,
     read_skip_specs_marker,
     read_unknown_change_metadata_keys,
 )
-from openspec.tasks import get_task_progress_for_change
-from openspec.validation import validate_change_delta_specs, validate_spec_content
+from _openspec.tasks import get_task_progress_for_change
+from _openspec.validation import validate_change_delta_specs, validate_spec_content
 
 ARCHIVE_DATE_PREFIX = re.compile(r"^\d{4}-\d{2}-\d{2}-")
 DELTA_HEADER = re.compile(r"^##\s+(ADDED|MODIFIED|REMOVED|RENAMED)\s+Requirements", re.I | re.M)

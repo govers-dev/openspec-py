@@ -902,7 +902,7 @@ def requirement_to_json(requirement: Requirement) -> dict[str, Any]:
 def parse_change_with_deltas(proposal_content: str, change_dir: str) -> dict[str, Any]:
     from pathlib import Path
 
-    from openspec.discovery import discover_spec_files
+    from _openspec.discovery import discover_spec_files
 
     parser = MarkdownParser(proposal_content)
     change = parser.parse_change(Path(change_dir).name)
