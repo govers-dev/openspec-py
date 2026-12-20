@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from openspec.validation import validate_change_delta_specs, validate_spec_content
+from _openspec.validation import validate_change_delta_specs, validate_spec_content
 from tests.conftest import VALID_DELTA, VALID_SPEC
 
 

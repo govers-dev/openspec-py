@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from openspec.parsers import parse_delta_spec
+from _openspec.parsers import parse_delta_spec
 
 
 def discover_spec_files(specs_root: Path) -> list[dict[str, str]]:

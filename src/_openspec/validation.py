@@ -5,14 +5,14 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from openspec.discovery import discover_spec_files, find_unread_delta_files, has_any_file_under
-from openspec.metadata import (
+from _openspec.discovery import discover_spec_files, find_unread_delta_files, has_any_file_under
+from _openspec.metadata import (
     METADATA_FILENAME,
     format_unknown_change_metadata_keys_message,
     read_skip_specs_marker,
     read_unknown_change_metadata_keys,
 )
-from openspec.parsers import (
+from _openspec.parsers import (
     MarkdownParser,
     contains_shall_or_must,
     count_empty_scenarios,
@@ -517,7 +517,7 @@ def _main_spec_modified_issues(modified, renamed, main_spec_file: Path, entry_pa
 
 
 def _archive_blockers(change_dir: Path, main_specs_dir: Path, already: set[str]) -> list[dict[str, Any]]:
-    from openspec.merge import build_updated_spec, find_spec_updates
+    from _openspec.merge import build_updated_spec, find_spec_updates
 
     issues: list[dict[str, Any]] = []
     try:
@@ -557,7 +557,7 @@ def _format_section_list(sections: list[str]) -> str:
 
 
 def validate_change_proposal(proposal_path: Path, strict: bool = False) -> dict[str, Any]:
-    from openspec.parsers import parse_change_with_deltas
+    from _openspec.parsers import parse_change_with_deltas
 
     issues: list[dict[str, Any]] = []
     try:

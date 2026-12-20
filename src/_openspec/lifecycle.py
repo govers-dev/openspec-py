@@ -1,4 +1,4 @@
-"""Read-only lifecycle action lookup from openspec/config.yaml."""
+"""Read-only lifecycle action lookup from _openspec/config.yaml."""
 
 from __future__ import annotations
 
@@ -8,8 +8,8 @@ from typing import Any
 
 import yaml
 
-from openspec.metadata import is_kebab_id
-from openspec.root import config_path
+from _openspec.metadata import is_kebab_id
+from _openspec.root import config_path
 
 LIFECYCLE_HOOKS = (
     "change.create.before",

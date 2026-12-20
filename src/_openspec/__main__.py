@@ -1,4 +1,4 @@
-from openspec.cli import main
+from _openspec.cli import main
 
 if __name__ == "__main__":
     raise SystemExit(main())

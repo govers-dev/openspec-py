@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from openspec.graph import resolve_artifact_outputs, resolve_change_schema, load_schema_from_dir
+from _openspec.graph import resolve_artifact_outputs, resolve_change_schema, load_schema_from_dir
 
 TASK_LINE_PATTERN = re.compile(
     r"^\s*(?:[-*+]|\d{1,9}[.)])\s*\[(?:\s*([^\]\s]?)\s*\](?![([])|\s+\])\s*(.*)"
